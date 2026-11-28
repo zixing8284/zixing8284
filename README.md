@@ -4,15 +4,17 @@
 **Weekly development breakdown**
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-5%2C283%20hrs%2028%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-5%2C284%20hrs%2020%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-297%20hrs%2055%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-298%20hrs%2053%20mins-blue?style=flat)
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-0-blue?style=flat)
 
 **🐱 My GitHub Data** 
 
 > 📦 310.9 kB Used in GitHub's Storage 
+ > 
+> 🏆 744 Contributions in the Year 2026
  > 
 > 💼 Opted to Hire
  > 
@@ -44,25 +46,25 @@ Sunday                   212 commits         ███░░░░░░░░�
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 9 hrs 12 mins (85.0%)
+⏱ AI Coding Time: 10 hrs 10 mins (84.92%)
 
-✍️ 1,789 lines written by AI, 20 lines written by hand (98.89% AI-written)
+✍️ 1,790 lines written by AI, 20 lines written by hand (98.9% AI-written)
 
-🔤 3,928,784 Input Tokens, 117,163 Output Tokens
+🔤 4,472,881 Input Tokens, 121,767 Output Tokens
 
-💵 $14.08 Estimated AI Cost This Week
+💵 $14.31 Estimated AI Cost This Week
 
-🧠 10 AI Sessions, 46 AI Prompts
+🧠 11 AI Sessions, 48 AI Prompts
 
-GPT                      2,133 lines         ████████████████████████░   97.09 % 
-Sonnet                   62 lines            █░░░░░░░░░░░░░░░░░░░░░░░░   02.82 % 
+GPT                      2,147 lines         ████████████████████████░   97.11 % 
+Sonnet                   62 lines            █░░░░░░░░░░░░░░░░░░░░░░░░   02.80 % 
 MiMo                     2 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.09 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 98.89% of written lines came from AI
-📝 Concise Prompter — average 116 characters per prompt
-🔁 Iterative Prompter — average 5 prompts per session
-🚀 High AI Trust — 36.9% of changed lines were hand-edited
+🤖 AI-Driven — 98.9% of written lines came from AI
+📝 Concise Prompter — average 121 characters per prompt
+🔁 Iterative Prompter — average 4 prompts per session
+🚀 High AI Trust — 36.76% of changed lines were hand-edited
 ```
 
 **I Mostly Code in TypeScript** 
@@ -78,6 +80,6 @@ Vue                      1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 27/11/2026 18:32:52 UTC
+ Last Updated on 28/11/2026 18:33:15 UTC
 <!--END_SECTION:waka-->
 
