@@ -4,17 +4,17 @@
 **Weekly development breakdown**
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-5%2C286%20hrs%202%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-5%2C289%20hrs%2049%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-300%20hrs%2024%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-304%20hrs%209%20mins-blue?style=flat)
 
-![Profile Views](http://img.shields.io/badge/Profile%20Views-0-blue?style=flat)
+![Profile Views](http://img.shields.io/badge/Profile%20Views-1-blue?style=flat)
 
 **🐱 My GitHub Data** 
 
-> 📦 584.7 kB Used in GitHub's Storage 
+> 📦 584.9 kB Used in GitHub's Storage 
  > 
-> 🏆 755 Contributions in the Year 2026
+> 🏆 763 Contributions in the Year 2026
  > 
 > 💼 Opted to Hire
  > 
@@ -25,46 +25,46 @@
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                248 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.91 % 
-🌆 Daytime                587 commits         █████████░░░░░░░░░░░░░░░░   37.65 % 
-🌃 Evening                449 commits         ███████░░░░░░░░░░░░░░░░░░   28.80 % 
-🌙 Night                  275 commits         ████░░░░░░░░░░░░░░░░░░░░░   17.64 % 
+🌞 Morning                250 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.97 % 
+🌆 Daytime                591 commits         █████████░░░░░░░░░░░░░░░░   37.76 % 
+🌃 Evening                449 commits         ███████░░░░░░░░░░░░░░░░░░   28.69 % 
+🌙 Night                  275 commits         ████░░░░░░░░░░░░░░░░░░░░░   17.57 % 
 ```
 📅 **I'm Most Productive on Monday** 
 
 ```text
-Monday                   291 commits         █████░░░░░░░░░░░░░░░░░░░░   18.67 % 
-Tuesday                  234 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.01 % 
-Wednesday                265 commits         ████░░░░░░░░░░░░░░░░░░░░░   17.00 % 
-Thursday                 179 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.48 % 
-Friday                   224 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.37 % 
-Saturday                 156 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.01 % 
-Sunday                   210 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.47 % 
+Monday                   291 commits         █████░░░░░░░░░░░░░░░░░░░░   18.59 % 
+Tuesday                  240 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.34 % 
+Wednesday                265 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.93 % 
+Thursday                 179 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.44 % 
+Friday                   224 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.31 % 
+Saturday                 156 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   09.97 % 
+Sunday                   210 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.42 % 
 ```
 
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 11 hrs 41 mins (84.19%)
+⏱ AI Coding Time: 15 hrs 9 mins (87.67%)
 
-✍️ 2,359 lines written by AI, 24 lines written by hand (98.99% AI-written)
+✍️ 3,501 lines written by AI, 24 lines written by hand (99.32% AI-written)
 
-🔤 6,537,131 Input Tokens, 310,037 Output Tokens
+🔤 8,784,222 Input Tokens, 746,617 Output Tokens
 
-💵 $18.96 Estimated AI Cost This Week
+💵 $25.14 Estimated AI Cost This Week
 
-🧠 19 AI Sessions, 64 AI Prompts
+🧠 28 AI Sessions, 91 AI Prompts
 
-GPT                      2,920 lines         ████████████████████████░   97.86 % 
-Sonnet                   62 lines            █░░░░░░░░░░░░░░░░░░░░░░░░   02.08 % 
-MiMo                     2 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.07 % 
+GPT                      4,076 lines         █████████████████████████   98.45 % 
+Sonnet                   62 lines            ░░░░░░░░░░░░░░░░░░░░░░░░░   01.50 % 
+MiMo                     2 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.05 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 98.99% of written lines came from AI
-📝 Concise Prompter — average 120 characters per prompt
+🤖 AI-Driven — 99.32% of written lines came from AI
+📝 Concise Prompter — average 122 characters per prompt
 🔁 Iterative Prompter — average 3 prompts per session
-🚀 High AI Trust — 30.22% of changed lines were hand-edited
+🚀 High AI Trust — 23.69% of changed lines were hand-edited
 ```
 
 **I Mostly Code in JavaScript** 
@@ -80,6 +80,6 @@ Vue                      1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 30/11/2026 18:35:53 UTC
+ Last Updated on 01/12/2026 18:42:41 UTC
 <!--END_SECTION:waka-->
 
