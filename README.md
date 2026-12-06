@@ -4,9 +4,9 @@
 **Weekly development breakdown**
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-5%2C293%20hrs%208%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-5%2C297%20hrs%2039%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-307%20hrs%2023%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-311%20hrs%2039%20mins-blue?style=flat)
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-1-blue?style=flat)
 
@@ -14,7 +14,7 @@
 
 > 📦 584.3 kB Used in GitHub's Storage 
  > 
-> 🏆 783 Contributions in the Year 2026
+> 🏆 787 Contributions in the Year 2026
  > 
 > 💼 Opted to Hire
  > 
@@ -25,47 +25,47 @@
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                252 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.93 % 
-🌆 Daytime                600 commits         █████████░░░░░░░░░░░░░░░░   37.93 % 
-🌃 Evening                452 commits         ███████░░░░░░░░░░░░░░░░░░   28.57 % 
-🌙 Night                  278 commits         ████░░░░░░░░░░░░░░░░░░░░░   17.57 % 
+🌞 Morning                252 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.89 % 
+🌆 Daytime                603 commits         ██████████░░░░░░░░░░░░░░░   38.02 % 
+🌃 Evening                453 commits         ███████░░░░░░░░░░░░░░░░░░   28.56 % 
+🌙 Night                  278 commits         ████░░░░░░░░░░░░░░░░░░░░░   17.53 % 
 ```
 📅 **I'm Most Productive on Monday** 
 
 ```text
-Monday                   291 commits         █████░░░░░░░░░░░░░░░░░░░░   18.39 % 
-Tuesday                  240 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.17 % 
-Wednesday                269 commits         ████░░░░░░░░░░░░░░░░░░░░░   17.00 % 
-Thursday                 181 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.44 % 
-Friday                   225 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.22 % 
-Saturday                 163 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.30 % 
-Sunday                   213 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.46 % 
+Monday                   291 commits         █████░░░░░░░░░░░░░░░░░░░░   18.35 % 
+Tuesday                  240 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.13 % 
+Wednesday                269 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.96 % 
+Thursday                 181 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.41 % 
+Friday                   225 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.19 % 
+Saturday                 163 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.28 % 
+Sunday                   217 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.68 % 
 ```
 
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 8 hrs 39 mins (91.61%)
+⏱ AI Coding Time: 12 hrs 55 mins (90.1%)
 
-✍️ 2,738 lines written by AI, 7 lines written by hand (99.74% AI-written)
+✍️ 3,290 lines written by AI, 102 lines written by hand (96.99% AI-written)
 
-🔤 6,803,308 Input Tokens, 970,598 Output Tokens
+🔤 12,608,100 Input Tokens, 1,335,922 Output Tokens
 
-💵 $19.35 Estimated AI Cost This Week
+💵 $33.07 Estimated AI Cost This Week
 
-🧠 24 AI Sessions, 73 AI Prompts
+🧠 29 AI Sessions, 125 AI Prompts
 
-GPT                      2,190 lines         ███████████████████░░░░░░   74.04 % 
-Sonnet                   764 lines           ██████░░░░░░░░░░░░░░░░░░░   25.83 % 
-Github-Copilot-Cli       4 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.14 % 
+GPT                      2,742 lines         ████████████████████░░░░░   78.12 % 
+Sonnet                   764 lines           █████░░░░░░░░░░░░░░░░░░░░   21.77 % 
+Github-Copilot-Cli       4 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.11 % 
 MiMo                     0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 99.74% of written lines came from AI
-📝 Concise Prompter — average 111 characters per prompt
-🔁 Iterative Prompter — average 3 prompts per session
-🚀 High AI Trust — 0.47% of changed lines were hand-edited
+🤖 AI-Driven — 96.99% of written lines came from AI
+📝 Concise Prompter — average 116 characters per prompt
+🔁 Iterative Prompter — average 4 prompts per session
+🚀 High AI Trust — 3.23% of changed lines were hand-edited
 ```
 
 **I Mostly Code in JavaScript** 
@@ -81,6 +81,6 @@ Vue                      1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 05/12/2026 18:32:44 UTC
+ Last Updated on 06/12/2026 18:32:52 UTC
 <!--END_SECTION:waka-->
 
