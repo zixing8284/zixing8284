@@ -4,9 +4,9 @@
 **Weekly development breakdown**
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-5%2C303%20hrs%2030%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-5%2C303%20hrs%2035%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-317%20hrs%2051%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-317%20hrs%2056%20mins-blue?style=flat)
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-5-blue?style=flat)
 
@@ -46,15 +46,15 @@ Sunday                   214 commits         ███░░░░░░░░�
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 2 hrs 13 mins (84.26%)
+⏱ AI Coding Time: 2 hrs 3 mins (73.54%)
 
-✍️ 106 lines written by AI, 6 lines written by hand (94.64% AI-written)
+✍️ 106 lines written by AI, 22 lines written by hand (82.81% AI-written)
 
-🔤 1,261,664 Input Tokens, 63,309 Output Tokens
+🔤 1,080,221 Input Tokens, 55,017 Output Tokens
 
-💵 $3.25 Estimated AI Cost This Week
+💵 $3.10 Estimated AI Cost This Week
 
-🧠 16 AI Sessions, 32 AI Prompts
+🧠 17 AI Sessions, 24 AI Prompts
 
 GPT                      120 lines           █████████████████████████   100.00 % 
 Code                     0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
@@ -63,10 +63,10 @@ Github-Copilot-Cli       0 lines             ░░░░░░░░░░░�
 Copilot                  0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 94.64% of written lines came from AI
-📝 Concise Prompter — average 108 characters per prompt
-🔁 Iterative Prompter — average 2 prompts per session
-🚀 High AI Trust — 6.25% of changed lines were hand-edited
+🤖 AI-Driven — 82.81% of written lines came from AI
+📝 Concise Prompter — average 115 characters per prompt
+🎯 One-Shot Prompter — average 1 prompts per session
+🚀 High AI Trust — 18.37% of changed lines were hand-edited
 ```
 
 **I Mostly Code in TypeScript** 
@@ -82,6 +82,6 @@ Python                   1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 14/12/2026 18:38:17 UTC
+ Last Updated on 15/12/2026 18:40:19 UTC
 <!--END_SECTION:waka-->
 
