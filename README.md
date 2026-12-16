@@ -8,7 +8,7 @@
 
 ![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-317%20hrs%2056%20mins-blue?style=flat)
 
-![Profile Views](http://img.shields.io/badge/Profile%20Views-5-blue?style=flat)
+![Profile Views](http://img.shields.io/badge/Profile%20Views-4-blue?style=flat)
 
 **🐱 My GitHub Data** 
 
@@ -46,7 +46,7 @@ Sunday                   214 commits         ███░░░░░░░░�
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 2 hrs 3 mins (73.54%)
+⏱ AI Coding Time: 2 hrs 3 mins (54.49%)
 
 ✍️ 106 lines written by AI, 22 lines written by hand (82.81% AI-written)
 
@@ -66,7 +66,7 @@ Copilot                  0 lines             ░░░░░░░░░░░�
 🤖 AI-Driven — 82.81% of written lines came from AI
 📝 Concise Prompter — average 115 characters per prompt
 🎯 One-Shot Prompter — average 1 prompts per session
-🚀 High AI Trust — 18.37% of changed lines were hand-edited
+🚀 High AI Trust — 18.92% of changed lines were hand-edited
 ```
 
 **I Mostly Code in TypeScript** 
@@ -82,6 +82,6 @@ Python                   1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 15/12/2026 18:40:19 UTC
+ Last Updated on 16/12/2026 18:33:04 UTC
 <!--END_SECTION:waka-->
 
