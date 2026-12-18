@@ -4,9 +4,9 @@
 **Weekly development breakdown**
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-5%2C303%20hrs%2035%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-5%2C304%20hrs%2021%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-317%20hrs%2056%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-318%20hrs%2041%20mins-blue?style=flat)
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-4-blue?style=flat)
 
@@ -46,27 +46,27 @@ Sunday                   214 commits         ███░░░░░░░░�
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 2 hrs 3 mins (41.51%)
+⏱ AI Coding Time: 2 hrs 48 mins (49.03%)
 
-✍️ 106 lines written by AI, 30 lines written by hand (77.94% AI-written)
+✍️ 335 lines written by AI, 32 lines written by hand (91.28% AI-written)
 
-🔤 1,080,221 Input Tokens, 55,017 Output Tokens
+🔤 1,483,425 Input Tokens, 81,974 Output Tokens
 
-💵 $3.10 Estimated AI Cost This Week
+💵 $4.22 Estimated AI Cost This Week
 
-🧠 18 AI Sessions, 24 AI Prompts
+🧠 19 AI Sessions, 27 AI Prompts
 
-GPT                      120 lines           █████████████████████████   100.00 % 
+GPT                      349 lines           █████████████████████████   98.31 % 
+Sonnet                   6 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.69 % 
 Code                     0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 MiMo                     0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 Github-Copilot-Cli       0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
-Copilot                  0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 77.94% of written lines came from AI
-📝 Concise Prompter — average 115 characters per prompt
+🤖 AI-Driven — 91.28% of written lines came from AI
+📝 Concise Prompter — average 160 characters per prompt
 🎯 One-Shot Prompter — average 1 prompts per session
-🚀 High AI Trust — 25.93% of changed lines were hand-edited
+🚀 High AI Trust — 11.03% of changed lines were hand-edited
 ```
 
 **I Mostly Code in TypeScript** 
@@ -82,6 +82,6 @@ Python                   1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 17/12/2026 18:32:56 UTC
+ Last Updated on 18/12/2026 18:33:16 UTC
 <!--END_SECTION:waka-->
 
