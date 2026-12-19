@@ -46,27 +46,27 @@ Sunday                   214 commits         ███░░░░░░░░�
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 2 hrs 48 mins (49.03%)
+⏱ AI Coding Time: 2 hrs 26 mins (46.6%)
 
-✍️ 335 lines written by AI, 32 lines written by hand (91.28% AI-written)
+✍️ 334 lines written by AI, 32 lines written by hand (91.26% AI-written)
 
-🔤 1,483,425 Input Tokens, 81,974 Output Tokens
+🔤 1,386,096 Input Tokens, 88,773 Output Tokens
 
-💵 $4.22 Estimated AI Cost This Week
+💵 $3.38 Estimated AI Cost This Week
 
-🧠 19 AI Sessions, 27 AI Prompts
+🧠 16 AI Sessions, 21 AI Prompts
 
-GPT                      349 lines           █████████████████████████   98.31 % 
+GPT                      348 lines           █████████████████████████   98.31 % 
 Sonnet                   6 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.69 % 
 Code                     0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
-MiMo                     0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 Github-Copilot-Cli       0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+Copilot                  0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 91.28% of written lines came from AI
-📝 Concise Prompter — average 160 characters per prompt
+🤖 AI-Driven — 91.26% of written lines came from AI
+📝 Concise Prompter — average 190 characters per prompt
 🎯 One-Shot Prompter — average 1 prompts per session
-🚀 High AI Trust — 11.03% of changed lines were hand-edited
+🚀 High AI Trust — 11.06% of changed lines were hand-edited
 ```
 
 **I Mostly Code in TypeScript** 
@@ -82,6 +82,6 @@ Python                   1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 18/12/2026 18:33:16 UTC
+ Last Updated on 19/12/2026 18:32:40 UTC
 <!--END_SECTION:waka-->
 
