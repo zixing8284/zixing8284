@@ -4,11 +4,11 @@
 **Weekly development breakdown**
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-5%2C304%20hrs%2021%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-5%2C307%20hrs%2023%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-318%20hrs%2041%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-321%20hrs%2015%20mins-blue?style=flat)
 
-![Profile Views](http://img.shields.io/badge/Profile%20Views-4-blue?style=flat)
+![Profile Views](http://img.shields.io/badge/Profile%20Views-3-blue?style=flat)
 
 **🐱 My GitHub Data** 
 
@@ -46,27 +46,26 @@ Sunday                   218 commits         ████░░░░░░░�
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 2 hrs 25 mins (48.02%)
+⏱ AI Coding Time: 3 hrs 23 mins (52.11%)
 
-✍️ 334 lines written by AI, 32 lines written by hand (91.26% AI-written)
+✍️ 4,364 lines written by AI, 43 lines written by hand (99.02% AI-written)
 
-🔤 1,341,339 Input Tokens, 80,378 Output Tokens
+🔤 3,018,114 Input Tokens, 695,679 Output Tokens
 
-💵 $3.37 Estimated AI Cost This Week
+💵 $19.85 Estimated AI Cost This Week
 
-🧠 14 AI Sessions, 19 AI Prompts
+🧠 9 AI Sessions, 20 AI Prompts
 
-GPT                      348 lines           █████████████████████████   98.31 % 
-Sonnet                   6 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.69 % 
-Code                     0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
-Github-Copilot-Cli       0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+Sonnet                   4,420 lines         ███████████████████████░░   91.70 % 
+GPT                      400 lines           ██░░░░░░░░░░░░░░░░░░░░░░░   08.30 % 
 Copilot                  0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+Github-Copilot-Cli       0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 91.26% of written lines came from AI
-📝 Concise Prompter — average 204 characters per prompt
-🎯 One-Shot Prompter — average 1 prompts per session
-🚀 High AI Trust — 11.06% of changed lines were hand-edited
+🤖 AI-Driven — 99.02% of written lines came from AI
+📝 Concise Prompter — average 170 characters per prompt
+🔁 Iterative Prompter — average 2 prompts per session
+🚀 High AI Trust — 2.33% of changed lines were hand-edited
 ```
 
 **I Mostly Code in TypeScript** 
@@ -82,6 +81,6 @@ Python                   1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 20/12/2026 18:33:24 UTC
+ Last Updated on 21/12/2026 18:33:09 UTC
 <!--END_SECTION:waka-->
 
