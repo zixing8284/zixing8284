@@ -4,7 +4,7 @@
 **Weekly development breakdown**
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-5%2C307%20hrs%2023%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-5%2C307%20hrs%2039%20mins-blue?style=flat)
 
 ![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-321%20hrs%2015%20mins-blue?style=flat)
 
@@ -46,26 +46,27 @@ Sunday                   218 commits         ████░░░░░░░�
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 3 hrs 18 mins (46.68%)
+⏱ AI Coding Time: 3 hrs 18 mins (46.34%)
 
 ✍️ 4,364 lines written by AI, 48 lines written by hand (98.91% AI-written)
 
-🔤 3,018,114 Input Tokens, 695,589 Output Tokens
+🔤 3,029,958 Input Tokens, 695,820 Output Tokens
 
-💵 $19.85 Estimated AI Cost This Week
+💵 $20.03 Estimated AI Cost This Week
 
-🧠 7 AI Sessions, 20 AI Prompts
+🧠 8 AI Sessions, 21 AI Prompts
 
 Sonnet                   4,420 lines         ███████████████████████░░   91.70 % 
 GPT                      400 lines           ██░░░░░░░░░░░░░░░░░░░░░░░   08.30 % 
+MiMo                     0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 Copilot                  0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 Github-Copilot-Cli       0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
 🤖 AI-Driven — 98.91% of written lines came from AI
-📝 Concise Prompter — average 170 characters per prompt
+📝 Concise Prompter — average 167 characters per prompt
 🔁 Iterative Prompter — average 3 prompts per session
-🚀 High AI Trust — 2.84% of changed lines were hand-edited
+🚀 High AI Trust — 4.06% of changed lines were hand-edited
 ```
 
 **I Mostly Code in TypeScript** 
@@ -81,6 +82,6 @@ Python                   1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 22/12/2026 18:33:38 UTC
+ Last Updated on 23/12/2026 18:33:13 UTC
 <!--END_SECTION:waka-->
 
