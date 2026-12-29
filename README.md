@@ -4,11 +4,11 @@
 **Weekly development breakdown**
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-5%2C313%20hrs%2042%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-5%2C314%20hrs%2047%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-326%20hrs%2040%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-327%20hrs%2046%20mins-blue?style=flat)
 
-![Profile Views](http://img.shields.io/badge/Profile%20Views-0-blue?style=flat)
+![Profile Views](http://img.shields.io/badge/Profile%20Views-1-blue?style=flat)
 
 **🐱 My GitHub Data** 
 
@@ -46,24 +46,24 @@ Sunday                   220 commits         ████░░░░░░░�
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 5 hrs 25 mins (62.84%)
+⏱ AI Coding Time: 6 hrs 37 mins (75.04%)
 
-✍️ 6,914 lines written by AI, 204 lines written by hand (97.13% AI-written)
+✍️ 7,040 lines written by AI, 182 lines written by hand (97.48% AI-written)
 
-🔤 2,401,672 Input Tokens, 312,120 Output Tokens
+🔤 2,652,119 Input Tokens, 342,648 Output Tokens
 
-💵 $738.25 Estimated AI Cost This Week
+💵 $750.19 Estimated AI Cost This Week
 
-🧠 11 AI Sessions, 27 AI Prompts
+🧠 13 AI Sessions, 32 AI Prompts
 
-MiMo                     7,081 lines         ████████████████████████░   95.05 % 
-GPT                      369 lines           █░░░░░░░░░░░░░░░░░░░░░░░░   04.95 % 
+MiMo                     7,081 lines         ███████████████████████░░   93.40 % 
+GPT                      500 lines           ██░░░░░░░░░░░░░░░░░░░░░░░   06.60 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 97.13% of written lines came from AI
-📄 Detailed Prompter — average 816 characters per prompt
+🤖 AI-Driven — 97.48% of written lines came from AI
+📄 Detailed Prompter — average 701 characters per prompt
 🔁 Iterative Prompter — average 2 prompts per session
-🚀 High AI Trust — 4.08% of changed lines were hand-edited
+🚀 High AI Trust — 3.45% of changed lines were hand-edited
 ```
 
 **I Mostly Code in TypeScript** 
@@ -79,6 +79,6 @@ Python                   1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 28/12/2026 18:33:06 UTC
+ Last Updated on 29/12/2026 18:34:30 UTC
 <!--END_SECTION:waka-->
 
