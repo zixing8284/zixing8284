@@ -14,7 +14,7 @@
 
 > 📦 579.6 kB Used in GitHub's Storage 
  > 
-> 🏆 805 Contributions in the Year 2026
+> 🏆 0 Contributions in the Year 2027
  > 
 > 💼 Opted to Hire
  > 
@@ -46,24 +46,24 @@ Sunday                   220 commits         ████░░░░░░░�
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 6 hrs 29 mins (95.44%)
+⏱ AI Coding Time: 4 hrs 45 mins (95.73%)
 
-✍️ 7,040 lines written by AI, 16 lines written by hand (99.77% AI-written)
+✍️ 2,323 lines written by AI, 15 lines written by hand (99.36% AI-written)
 
-🔤 2,597,572 Input Tokens, 341,579 Output Tokens
+🔤 2,045,505 Input Tokens, 216,503 Output Tokens
 
-💵 $749.01 Estimated AI Cost This Week
+💵 $522.68 Estimated AI Cost This Week
 
-🧠 11 AI Sessions, 29 AI Prompts
+🧠 10 AI Sessions, 24 AI Prompts
 
-MiMo                     7,081 lines         ███████████████████████░░   93.40 % 
-GPT                      500 lines           ██░░░░░░░░░░░░░░░░░░░░░░░   06.60 % 
+MiMo                     2,065 lines         ████████████████████░░░░░   80.51 % 
+GPT                      500 lines           █████░░░░░░░░░░░░░░░░░░░░   19.49 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 99.77% of written lines came from AI
-📄 Detailed Prompter — average 768 characters per prompt
-🔁 Iterative Prompter — average 3 prompts per session
-🚀 High AI Trust — 0.33% of changed lines were hand-edited
+🤖 AI-Driven — 99.36% of written lines came from AI
+📄 Detailed Prompter — average 569 characters per prompt
+🔁 Iterative Prompter — average 2 prompts per session
+🚀 High AI Trust — 0.85% of changed lines were hand-edited
 ```
 
 **I Mostly Code in TypeScript** 
@@ -79,6 +79,6 @@ Python                   1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 31/12/2026 18:33:03 UTC
+ Last Updated on 01/01/2027 18:32:45 UTC
 <!--END_SECTION:waka-->
 
